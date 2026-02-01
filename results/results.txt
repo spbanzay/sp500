@@ -1,0 +1,6 @@
+Backtest results
+----------------
+Sharpe ratio: 1.00
+Max drawdown: -61.07%
+Total return (Strategy): 1645.71%
+Total return (Benchmark): 83.31%
